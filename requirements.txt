@@ -1,0 +1,2 @@
+# bson2schema needs only the BSON codec, which ships with pymongo.
+pymongo
